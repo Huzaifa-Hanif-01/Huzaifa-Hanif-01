@@ -10,7 +10,7 @@
 <p align="center">
   <a href="mailto:huzaifahanif.k@gmail.com"><img src="https://img.shields.io/badge/email-0d1117?style=for-the-badge&logo=gmail&logoColor=3fb950" /></a>
   <a href="https://www.linkedin.com/in/huzaifa-hanif-08b512327/"><img src="https://img.shields.io/badge/linkedin-0d1117?style=for-the-badge&logo=linkedin&logoColor=3fb950" /></a>
-  <img src="https://komarev.com/ghpvc/?username=huzaifa-2123&style=for-the-badge&color=3fb950&label=profile+views" />
+  <img src="https://komarev.com/ghpvc/?username=Huzaifa-Hanif-01&style=for-the-badge&color=3fb950&label=profile+views" />
 </p>
 
 <br>
@@ -43,10 +43,10 @@
 ## 🔩 Built
 
 <p align="center">
-  <a href="https://github.com/huzaifa-2123/ESP_8266-Based-Rfid-Attendance-System"><img src="https://github-readme-stats.vercel.app/api/pin/?username=huzaifa-2123&repo=ESP_8266-Based-Rfid-Attendance-System&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9&border_color=30363d" /></a>
-  <a href="https://github.com/huzaifa-2123/HAPPY-DENT_DBMS_CEP"><img src="https://github-readme-stats.vercel.app/api/pin/?username=huzaifa-2123&repo=HAPPY-DENT_DBMS_CEP&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9&border_color=30363d" /></a>
-  <a href="https://github.com/huzaifa-2123/BEL-CEP"><img src="https://github-readme-stats.vercel.app/api/pin/?username=huzaifa-2123&repo=BEL-CEP&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9&border_color=30363d" /></a>
-  <a href="https://github.com/huzaifa-2123/BEL-OEL-DIY-ARDUINO"><img src="https://github-readme-stats.vercel.app/api/pin/?username=huzaifa-2123&repo=BEL-OEL-DIY-ARDUINO&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9&border_color=30363d" /></a>
+  <a href="https://github.com/Huzaifa-Hanif-01/ESP_8266-Based-Rfid-Attendance-System"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Huzaifa-Hanif-01&repo=ESP_8266-Based-Rfid-Attendance-System&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9&border_color=30363d" /></a>
+  <a href="https://github.com/Huzaifa-Hanif-01/HAPPY-DENT_DBMS_CEP"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Huzaifa-Hanif-01&repo=HAPPY-DENT_DBMS_CEP&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9&border_color=30363d" /></a>
+  <a href="https://github.com/Huzaifa-Hanif-01/GAM-001_Space-Invaders"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Huzaifa-Hanif-01&repo=GAM-001_Space-Invaders&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9&border_color=30363d" /></a>
+  <a href="https://github.com/Huzaifa-Hanif-01/BEL-OEL-DIY-ARDUINO"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Huzaifa-Hanif-01&repo=BEL-OEL-DIY-ARDUINO&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9&border_color=30363d" /></a>
 </p>
 
 ## 🧰 Toolkit
@@ -66,10 +66,10 @@
 ## 📈 Signal
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=huzaifa-2123&show_icons=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9&border_color=30363d&ring_color=3fb950" />
-  <img height="160" src="https://streak-stats.demolab.com?user=huzaifa-2123&background=0d1117&border=30363d&ring=3fb950&fire=3fb950&currStreakLabel=3fb950&sideLabels=c9d1d9&dates=6e7681&currStreakNum=e6edf3&sideNums=e6edf3" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Huzaifa-Hanif-01&show_icons=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9&border_color=30363d&ring_color=3fb950" />
+  <img height="160" src="https://streak-stats.demolab.com?user=Huzaifa-Hanif-01&background=0d1117&border=30363d&ring=3fb950&fire=3fb950&currStreakLabel=3fb950&sideLabels=c9d1d9&dates=6e7681&currStreakNum=e6edf3&sideNums=e6edf3" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/huzaifa-2123/huzaifa-2123/output/github-snake-dark.svg" alt="snake eating my contribution graph" />
+  <img src="https://raw.githubusercontent.com/Huzaifa-Hanif-01/Huzaifa-Hanif-01/output/github-snake-dark.svg" alt="snake eating my contribution graph" />
 </p>
