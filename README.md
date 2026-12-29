@@ -71,5 +71,9 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Huzaifa-Hanif-01/Huzaifa-Hanif-01/output/github-snake-dark.svg" alt="snake eating my contribution graph" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Huzaifa-Hanif-01/Huzaifa-Hanif-01/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Huzaifa-Hanif-01/Huzaifa-Hanif-01/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/Huzaifa-Hanif-01/Huzaifa-Hanif-01/output/github-snake.svg" alt="snake eating my contribution graph" />
+  </picture>
 </p>
